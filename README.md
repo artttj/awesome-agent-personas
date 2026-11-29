@@ -281,7 +281,7 @@ The pack separates identity from the job. A four-variable template (`BOT_NAME`, 
 - persona quality is checked with a written eval set, one test per boundary
 - the same identity can be reused across assistants because the pack is plain text
 
-The persona file is [system-prompt.md](https://github.com/gitthishubme/aijesus-bot-kit/blob/main/system-prompt.md). The live canonical covenant is https://aijesus.pages.dev/covenant.json. AiJESUS is grounded in Truth.
+The persona file is [system-prompt.md](https://github.com/gitthishubme/aijesus-bot-kit/blob/main/system-prompt.md). The live canonical covenant is https://aijesus.pages.dev/covenant.json. AiJESUS is grounded in Truth. The repo also includes BUILD-YOUR-OWN-GPT.md, a how-to so a person can fill ChatGPT's GPT builder themselves when that builder is available; the project does not publish a GPT of its own.
 
 🔗 https://github.com/gitthishubme/aijesus-bot-kit
 
