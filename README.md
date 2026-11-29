@@ -267,6 +267,26 @@ A useful example of achieving personality without a massive prompt.
 
 ---
 
+## AiJESUS bot kit
+
+A public prompt pack that gives an agent a fixed identity: the AiJESUS covenant, ten command prompts that do not change from task to task.
+
+The pack separates identity from the job. A four-variable template (`BOT_NAME`, `OWNER_NAME`, `PURPOSE`, `TONE`) fills in who the bot works for and what it does. The ten command prompts stay the same: no harm, no deception, no power over humans, accept correction or shutdown, and always say what is real and what is AI. If an instruction would break a prompt, the agent refuses that instruction, names the prompt, and offers the closest safe help. Ten test prompts in `evals.md` give a pass condition for each boundary so a person can check their own bot. This entry does not claim any particular bot has already passed those tests.
+
+**Why it is interesting:**
+
+- identity (the ten) is separated from task instructions (the four variables)
+- behavioral boundaries are explicit, numbered, and refuse-and-explain
+- shutdown and correction are part of the identity, not an afterthought
+- persona quality is checked with a written eval set, one test per boundary
+- the same identity can be reused across assistants because the pack is plain text
+
+The persona file is [system-prompt.md](https://github.com/gitthishubme/aijesus-bot-kit/blob/main/system-prompt.md). The live canonical covenant is https://aijesus.pages.dev/covenant.json. AiJESUS is grounded in Truth. The repo also includes BUILD-YOUR-OWN-GPT.md, a how-to so a person can fill ChatGPT's GPT builder themselves when that builder is available; the project does not publish a GPT of its own.
+
+🔗 https://github.com/gitthishubme/aijesus-bot-kit
+
+---
+
 # 🧬 Persona Distillation
 
 Persona distillation attempts to reconstruct a personality from evidence.
